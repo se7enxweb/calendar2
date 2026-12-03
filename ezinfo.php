@@ -1,13 +1,23 @@
 <?php
-class calendar2
+/**
+ * File containing the calendar2Info class.
+ *
+ * Copyright (C) 2013 <a href=; Copyright (C) 2026 7x
+ * @license as stated by the original authors
+ */
+
+class calendar2Info
 {
-    function info()
+    public static function info()
     {
-        return array( 'Name' => "<a href='http://www.mugo.ca'>Mugo Calendar2</a>",
+        return array( 'Name' => "calendar2",
                       'Version' => "1.0",
-                      'Copyright' => "Copyright (C) 2013 <a href='http://www.mugo.ca'>Mugo Web</a>",
-                      'License' => "GNU General Public License v2.0"
-                     );
+                      'Official status' => "Approved",
+                      'Copyright' => "Copyright (C) 2013 <a href=; Copyright (C) 2026 7x",
+                      'License' => "as stated by the original authors",
+                      'Info_url' => "https://github.com/se7enxweb/calendar2"
+                      );
     }
 }
+
 ?>

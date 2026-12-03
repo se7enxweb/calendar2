@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/calendar2",
+    "description": "Calendar extension with Ajax front-end for eZ Publish",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/calendar2",
+    "authors": [
+        {
+            "name": "mugoweb",
+            "homepage": "https://github.com/mugoweb",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/calendar2/issues",
+        "source": "https://github.com/se7enxweb/calendar2"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "calendar2",
+        "exponential-extension-name": "calendar2",
+        "ezpublish-legacy-extension-name": "calendar2"
+    }
+}
